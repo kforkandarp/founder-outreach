@@ -1,0 +1,10 @@
+streamlit>=1.51,<2
+psycopg[binary]
+pdfplumber
+python-dotenv
+pydantic>=2,<3
+pandas
+jinja2
+dnspython
+requests
+pytest

@@ -1,0 +1,33 @@
+# Virtual environment / Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Secrets (example is safe to commit)
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local data and build artifacts
+uploads/
+data/private/
+*.pdf
+*.dump
+*.backup
+*.sql.gz
+*.zip
+*.log
+*.tmp
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+# Single-user prototype: do not expose candidate profiles on the LAN.
+[server]
+address = "127.0.0.1"
+maxUploadSize = 5
