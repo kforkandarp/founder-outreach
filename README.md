@@ -112,8 +112,6 @@ This is a single-user local prototype, not a secure multi-user deployment. No OC
 See [data sourcing](docs/data_sourcing.md), [matching and outreach](docs/resume_matching.md), [evaluation](docs/final_quality.md) and [contact experiment](docs/founder_contact_experiment.md). Never commit `.env`, app passwords, raw resumes, database dumps or private outreach evidence.
 
 
-## Testing and publication
+## Testing
 
 `python -m pytest -q` runs 31 isolated tests using mocked model responses/vectors and SMTP where applicable. It is not a live integration test; use the steps above to verify PostgreSQL, Ollama, the UI and test delivery locally.
-
-Use `git check-ignore -v .env uploads/resume.pdf .venv/` and inspect `git diff --cached --name-only` before committing. `.env.example` is intentionally public and contains only local development defaults and blank SMTP fields. Never publish private candidate profiles, outreach database exports or real credentials.
