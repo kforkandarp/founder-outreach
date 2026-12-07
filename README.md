@@ -2,6 +2,12 @@
 
 A local, review-first AI outreach assistant for discovering relevant founders at Indian startups and scaleups. Built for the Proofr founding full-stack internship assignment.
 
+## Demo walkthrough
+
+[Watch the 5-minute product demonstration on Loom](https://www.loom.com/share/2d2e43e3bb0d4231aa80a24c34a53a55)
+
+The walkthrough covers resume extraction, semantic founder matching, personalised email generation, test email delivery, outreach tracking, and the key architectural decisions behind the application.
+
 ## What it does
 
 - Upload a text-based resume, review extracted skills, experience, education and projects, and save a profile.
